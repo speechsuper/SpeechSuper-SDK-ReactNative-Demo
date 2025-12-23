@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-519440870/react-native-gradle-plugin.iml" filepath="$PROJECT_DIR$/.idea/modules/-519440870/react-native-gradle-plugin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-519440870/react-native-gradle-plugin.main.iml" filepath="$PROJECT_DIR$/.idea/modules/-519440870/react-native-gradle-plugin.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/-519440870/react-native-gradle-plugin.test.iml" filepath="$PROJECT_DIR$/.idea/modules/-519440870/react-native-gradle-plugin.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/reactNativeDemo.iml" filepath="$PROJECT_DIR$/.idea/reactNativeDemo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/reactNativeDemo.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/reactNativeDemo.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/reactNativeDemo.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/reactNativeDemo.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/reactNativeDemo.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/reactNativeDemo.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/reactNativeDemo.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/reactNativeDemo.app.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/skegn_lib/reactNativeDemo.skegn_lib.iml" filepath="$PROJECT_DIR$/.idea/modules/skegn_lib/reactNativeDemo.skegn_lib.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/skegn_lib/reactNativeDemo.skegn_lib.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/skegn_lib/reactNativeDemo.skegn_lib.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/skegn_lib/reactNativeDemo.skegn_lib.main.iml" filepath="$PROJECT_DIR$/.idea/modules/skegn_lib/reactNativeDemo.skegn_lib.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/skegn_lib/reactNativeDemo.skegn_lib.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/skegn_lib/reactNativeDemo.skegn_lib.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/skegn_library/reactNativeDemo.skegn_library.iml" filepath="$PROJECT_DIR$/.idea/modules/skegn_library/reactNativeDemo.skegn_library.iml" />
+    </modules>
+  </component>
+</project>
